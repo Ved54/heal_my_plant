@@ -1,0 +1,146 @@
+{
+    "Chrysanthemum": {
+        "Bacterial Leaf Spot": [
+            "Isolate plant to prevent spread",
+            "Prune infected leaves",
+            "Reduce humidity and increase ventilation",
+            "Water at base, keeping leaves dry",
+            "Apply copper or neem spray",
+            "Sterilize tools regularly"
+        ],
+        "Septoria Leaf Spot": [
+            "Quarantine infected plant",
+            "Remove spotted leaves",
+            "Improve airflow and reduce humidity",
+            "Water at soil level only",
+            "Apply baking soda or fungicide spray",
+            "Sanitize surroundings"
+        ]
+    },
+    "Hibiscus": {
+        "Blight": [
+            "Isolate infected plant",
+            "Prune infected parts",
+            "Improve air circulation",
+            "Water only when soil is dry",
+            "Use neem or copper spray",
+            "Repot if roots are infected"
+        ],
+        "Scorch": [
+            "Move plant to filtered light",
+            "Remove burnt leaves",
+            "Maintain humidity using pebble tray",
+            "Apply aloe gel to heal leaves"
+        ],
+        "Necrosis": [
+            "Isolate plant",
+            "Prune necrotic tissue",
+            "Improve drainage and airflow",
+            "Apply neem or copper spray",
+            "Repot if roots are damaged"
+        ]
+    },
+    "Money Plant": {
+        "Bacterial Wilt": [
+            "Isolate and prune infected areas",
+            "Stop watering and dry soil completely",
+            "Apply hydrogen peroxide or copper spray",
+            "Sanitize all tools and pots",
+            "Repot in fresh soil if infection persists"
+        ],
+        "Chlorosis": [
+            "Increase bright indirect light",
+            "Adjust watering schedule",
+            "Apply iron or nitrogen supplements",
+            "Repot in well-draining soil"
+        ],
+        "Manganese Toxicity": [
+            "Flush soil with clean water",
+            "Adjust soil pH using lime",
+            "Pause fertilization for a few weeks",
+            "Prune damaged foliage",
+            "Repot in neutral pH soil",
+            "Use distilled or rainwater"
+        ]
+    },
+    "Rose": {
+        "Black Spot": [
+            "Isolate infected plant",
+            "Prune infected leaves and stems",
+            "Improve airflow and reduce humidity",
+            "Apply neem or sulfur fungicide",
+            "Sanitize environment and tools"
+        ],
+        "Downy Mildew": [
+            "Quarantine plant immediately",
+            "Prune affected parts",
+            "Increase ventilation",
+            "Apply baking soda or copper fungicide",
+            "Replace topsoil if infection persists"
+        ],
+        "Insect Damage": [
+            "Identify and isolate pests",
+            "Wash leaves with lukewarm water",
+            "Apply mild soap or neem oil spray",
+            "Prune heavily damaged parts",
+            "Increase humidity to prevent mites"
+        ],
+        "Mosaic Virus": [
+            "Isolate infected rose",
+            "Prune symptomatic leaves",
+            "Control pests like aphids and whiteflies",
+            "Sanitize tools after use",
+            "Avoid propagation from infected plants"
+        ],
+        "Powdery Mildew": [
+            "Isolate plant to contain spores",
+            "Prune powdery leaves and buds",
+            "Improve airflow and humidity control",
+            "Apply baking soda or sulfur fungicide",
+            "Maintain dry leaves and clean area"
+        ],
+        "Yellow Mosaic Virus": [
+            "Isolate plant permanently",
+            "Prune infected leaves",
+            "Control pest vectors",
+            "Sanitize tools and surroundings",
+            "Avoid propagation from infected plants"
+        ],
+        "Rust": [
+            "Isolate affected rose",
+            "Prune rusty leaves",
+            "Apply neem or sulfur fungicide",
+            "Water at soil level only",
+            "Improve airflow and reduce humidity"
+        ]
+    },
+    "Turmeric": {
+        "Blotch": [
+            "Isolate infected plant",
+            "Prune blotched leaves",
+            "Improve airflow and reduce humidity",
+            "Apply neem or copper fungicide",
+            "Repot if rhizomes are affected"
+        ],
+        "Leaf Spot": [
+            "Quarantine plant for 2–3 weeks",
+            "Prune affected leaves",
+            "Apply baking soda or copper spray",
+            "Maintain proper ventilation"
+        ],
+        "Aphid Infestation": [
+            "Isolate to contain pests",
+            "Wash leaves with water regularly",
+            "Spray with soap or neem solution",
+            "Prune heavily infested parts",
+            "Increase humidity slightly"
+        ],
+        "Leaf Necrosis": [
+            "Isolate infected plant",
+            "Prune necrotic or blackened parts",
+            "Improve drainage and airflow",
+            "Apply neem or copper spray",
+            "Repot if rhizomes show decay"
+        ]
+    }
+}
